@@ -122,3 +122,46 @@ body{color:var(--brand-ink)}
   .payment-deadline{line-height:1.65}
 }
 
+
+/* 本人指定の見本に沿うファーストビュー。写真は実写P025。 */
+.hero-image{max-width:1280px;padding-top:0}
+.hero-stage{position:relative;isolation:isolate;min-height:610px;overflow:hidden;background:#f9fbf8}
+.hero-walk{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 44%;z-index:-2}
+.hero-stage::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(255,255,255,.98) 0%,rgba(255,255,255,.90) 35%,rgba(255,255,255,.12) 71%),linear-gradient(180deg,rgba(255,255,255,.73),transparent 52%)}
+.hero-stage-copy{position:relative;max-width:740px;padding:52px 38px 145px 7%;text-align:left;color:#234c49;text-shadow:0 1px 10px #fff}
+.hero-target{font:21px/1.65 'Yu Mincho',serif;letter-spacing:.07em;margin:0 0 24px}
+.hero-stage h1{font:500 clamp(34px,4.1vw,59px)/1.45 'Yu Mincho',serif;letter-spacing:.04em;margin:0 0 18px}
+.hero-stage h1 em{font-size:1.38em;font-style:normal;font-weight:600}
+.hero-course{font:20px/1.5 'Yu Mincho',serif;letter-spacing:.06em;margin:0 0 20px}
+.hero-course span{padding:0 .35em;color:#9aac9a}
+.hero-calendar{display:inline-flex;align-items:baseline;gap:3px;background:rgba(255,255,255,.84);padding:10px 20px;font-family:'Yu Mincho',serif;white-space:nowrap;margin:0}
+.hero-calendar small{font-size:15px;margin-right:6px}.hero-calendar strong{font:400 32px Georgia,serif}.hero-calendar span{font-size:15px}.hero-calendar b{font-weight:400;color:#8a9987;padding:0 4px}
+.hero-stage .hero-points{position:absolute;bottom:16px;right:4%;gap:12px;padding:0}
+.hero-stage .hero-points span{width:120px;height:120px;box-shadow:0 2px 16px #193c3326;background:rgba(249,255,251,.94);font:700 18px/1.38 'Yu Mincho',serif;color:#234c49}
+.hero-stage .hero-points small{display:block;font:12px/1.3 sans-serif;margin-top:2px}
+.hero-under{padding:16px 4% 8px}.hero-under .hero-benefit{margin:0;font-size:23px}
+@media(max-width:700px){
+  .hero-stage{height:min(710px,176vw);min-height:610px}
+  .hero-walk{top:225px;height:calc(100% - 225px);object-fit:cover;object-position:40% 28%}
+  .hero-stage::before{background:linear-gradient(180deg,#fff 0%,rgba(255,255,255,.99) 28%,rgba(255,255,255,.88) 39%,rgba(255,255,255,.15) 58%,transparent 74%)}
+  .hero-stage-copy{padding:38px 12px 0;max-width:none;text-align:center}
+  .hero-target{font-size:15px;line-height:1.65;margin:0 0 19px}
+  .hero-stage h1{font-size:clamp(26px,7vw,38px);line-height:1.35;margin:0 0 17px}
+  .hero-stage h1 em{font-size:1.42em}
+  .hero-course{font-size:14px;margin:0 0 10px;letter-spacing:0}
+  .hero-calendar{padding:6px 9px;gap:1px}.hero-calendar small{font-size:11px;margin-right:2px}.hero-calendar strong{font-size:22px}.hero-calendar span{font-size:11px}.hero-calendar b{padding:0 2px}
+  .hero-stage .hero-points{bottom:12px;right:0;left:0;justify-content:space-evenly;gap:3px}
+  .hero-stage .hero-points span{width:29vw;height:29vw;max-width:116px;max-height:116px;font-size:clamp(12px,3.55vw,16px);line-height:1.4}
+  .hero-stage .hero-points small{font-size:10px}
+  .hero-under{display:flex;align-items:center;gap:10px;padding:13px 18px}.hero-under .hero-benefit{font-size:16px;margin:0;flex:1}.hero-under .button{font-size:12px;padding:8px 10px;min-height:40px;flex:1}
+  .lesson-card{display:block}.lesson-card>img{width:100%;height:210px;min-height:0;object-fit:cover}.lesson-card>div{padding:15px 17px}.lesson-card h3{font-size:20px}
+}
+
+.hero-walk{width:145%;max-width:none;left:0}
+.worry-groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.worry-groups>div{border-top:1px solid var(--brand-border);padding-top:12px}
+.worry-groups h3{font-size:17px;letter-spacing:.12em;color:#607a5c;margin:0 0 10px}
+.worry-groups .worry-grid{display:block;margin:0;padding:0;list-style:none}
+.worry-groups .worry-grid li{display:block;background:none;border:0;border-bottom:1px solid #e4ebe1;border-radius:0;padding:9px 4px 9px 23px;position:relative;font-size:15px;line-height:1.7}
+.worry-groups .worry-grid li::before{content:'✓';position:absolute;left:3px;color:#607a5c}
+@media(max-width:700px){.hero-walk{width:100%;left:0}.worry-groups{display:block}.worry-groups>div{margin:0 0 18px}.worry-groups h3{font-size:15px;margin-bottom:3px}.worry-groups .worry-grid li{font-size:15px}}
